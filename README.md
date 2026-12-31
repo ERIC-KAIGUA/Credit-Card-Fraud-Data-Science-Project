@@ -1,5 +1,9 @@
 # Credit Card Fraud Detection: Data Science & Power BI Analytics
 
+<p align="center">
+<img width="683" height="382" alt="Fraud Analysis and Transaction Patterns" src="https://github.com/user-attachments/assets/a0ed5cf5-5015-4b5f-bf92-04a9f6fcb7d8" />
+</p>
+
 ## 1. Project Overview
 
 Credit card fraud is a significant challenge for financial institutions, payment processors, and consumers. Detecting fraudulent transactions accurately is difficult because fraudulent activity represents only a very small proportion of overall transaction activity.
@@ -338,36 +342,9 @@ The project uses the following tools and technologies:
 - DAX
 - Git and GitHub
 
-## 13. Repository Structure
 
-The repository is organized to separate data analysis, machine learning work, and business intelligence reporting.
 
-A suggested structure is:
-
-```text
-credit-card-fraud-detection/
-│
-│
-├── creditcardDS.ipynb
-│ 
-│
-├── powerbi/
-│   ├── fraud_detection_dashboard.pbix
-│   └── screenshots/
-│       ├── fraud_overview.png
-│       └── fraud_analysis.png
-│
-├── model_comparison.csv
-│
-│
-├── requirements.txt
-│
-└── README.md
-```
-
-*The filenames above are suggested examples. Update the structure to reflect the actual files in the repository.*
-
-## 14. How to Run the Project
+## 13. How to Run the Project
 
 ### Prerequisites
 
@@ -403,7 +380,7 @@ jupyter notebook
 
 6. Open the Power BI report using Microsoft Power BI Desktop.
 
-## 15. Conclusion
+## 14. Conclusion
 
 This project demonstrates an end-to-end data science workflow applied to credit card fraud detection.
 
