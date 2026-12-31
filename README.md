@@ -1,5 +1,9 @@
 # Credit Card Fraud Detection: Data Science & Power BI Analytics
 
+<p align="center">
+<img width="683" height="382" alt="Fraud Analysis and Transaction Patterns" src="https://github.com/user-attachments/assets/a0ed5cf5-5015-4b5f-bf92-04a9f6fcb7d8" />
+</p>
+
 ## 1. Project Overview
 
 Credit card fraud is a significant challenge for financial institutions, payment processors, and consumers. Detecting fraudulent transactions accurately is difficult because fraudulent activity represents only a very small proportion of overall transaction activity.
