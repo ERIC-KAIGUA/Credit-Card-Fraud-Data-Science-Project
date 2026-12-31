@@ -1,0 +1,8 @@
+Model,Accuracy,Precision,Recall,F1,Average_Precision
+Logistic Regression,0.9732,0.0555,0.9016,0.1045,0.7469
+Random Forest,0.9994,0.9025,0.7619,0.8257,0.8282
+KNN,0.9994,0.892,0.727,0.8004,0.7675
+SVM,0.9971,0.3422,0.6698,0.4494,0.4058
+Decision Tree,0.999,0.7114,0.7492,0.7286,0.5334
+Gradient Boosting,0.9987,0.6396,0.3937,0.4181,0.29
+XGBoost,0.9994,0.9048,0.7524,0.8205,0.8208
