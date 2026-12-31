@@ -255,6 +255,9 @@ Key visualizations include:
 
 The dashboard is designed to provide a quick understanding of the scale of the fraud detection problem.
 
+<img width="667" height="377" alt="Transaction Activity and Fraud Distribution Report" src="https://github.com/user-attachments/assets/2e1d0a7d-97e8-43fe-95fa-be0d52156ced" />
+
+
 ### Dashboard 2: Fraud Analysis
 
 The second dashboard focuses on deeper fraud patterns and model evaluation.
@@ -273,6 +276,9 @@ Key visualizations include:
 - Machine learning model comparison using Precision, Recall, F1-score, and Average Precision.
 
 Together, the dashboards connect exploratory analysis with machine learning results and provide a more accessible way to communicate the findings.
+
+<img width="683" height="382" alt="Fraud Analysis and Transaction Patterns" src="https://github.com/user-attachments/assets/bbca4ca6-2dca-4d95-83d2-53756f0dac4b" />
+
 
 ## 10. Key Findings
 
