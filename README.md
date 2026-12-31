@@ -338,36 +338,9 @@ The project uses the following tools and technologies:
 - DAX
 - Git and GitHub
 
-## 13. Repository Structure
 
-The repository is organized to separate data analysis, machine learning work, and business intelligence reporting.
 
-A suggested structure is:
-
-```text
-credit-card-fraud-detection/
-│
-│
-├── creditcardDS.ipynb
-│ 
-│
-├── powerbi/
-│   ├── fraud_detection_dashboard.pbix
-│   └── screenshots/
-│       ├── fraud_overview.png
-│       └── fraud_analysis.png
-│
-├── model_comparison.csv
-│
-│
-├── requirements.txt
-│
-└── README.md
-```
-
-*The filenames above are suggested examples. Update the structure to reflect the actual files in the repository.*
-
-## 14. How to Run the Project
+## 13. How to Run the Project
 
 ### Prerequisites
 
@@ -403,7 +376,7 @@ jupyter notebook
 
 6. Open the Power BI report using Microsoft Power BI Desktop.
 
-## 15. Conclusion
+## 14. Conclusion
 
 This project demonstrates an end-to-end data science workflow applied to credit card fraud detection.
 
