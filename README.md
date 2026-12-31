@@ -347,14 +347,9 @@ A suggested structure is:
 ```text
 credit-card-fraud-detection/
 │
-├── data/
-│   └── README.md
 │
-├── notebooks/
-│   ├── 01_data_exploration.ipynb
-│   ├── 02_data_preprocessing.ipynb
-│   ├── 03_model_training.ipynb
-│   └── 04_model_evaluation.ipynb
+├── creditcardDS.ipynb
+│ 
 │
 ├── powerbi/
 │   ├── fraud_detection_dashboard.pbix
@@ -362,9 +357,8 @@ credit-card-fraud-detection/
 │       ├── fraud_overview.png
 │       └── fraud_analysis.png
 │
-├── results/
-│   ├── model_comparison.csv
-│   └── feature_importance.csv
+├── model_comparison.csv
+│
 │
 ├── requirements.txt
 │
